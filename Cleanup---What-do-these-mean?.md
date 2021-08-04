@@ -1,4 +1,4 @@
-# There are currently 4 options that you can configure under Cleanup.
+## There are currently 4 options that you can configure under Cleanup.
 
 Clean Temp Folders: This will clear your C:\Windows\Temp folders and C:\Users\(YourName)\AppData\Local\Temp folders, you might need to open these folders and make sure you have access before cleaning
 
